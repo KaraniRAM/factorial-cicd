@@ -6,3 +6,7 @@ def factorial(n):
         result*=i
     return result
 #print(factorial(10))
+
+
+
+
