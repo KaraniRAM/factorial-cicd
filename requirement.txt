@@ -1,1 +1,2 @@
 pytest
+stripapikey="sk-live1234567890"
